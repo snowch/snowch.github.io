@@ -84,6 +84,20 @@ jobs:
           mkdir -p _build/html/cravings-lab
           cp redirects/cravings-lab/index.html _build/html/cravings-lab/index.html
 
+      - name: Include Quant Research Lab
+        env:
+          QUANT_COURSE_COMMIT: 71aec3692c4f2477f8c56a2e30df135ef42ebc69
+        run: |
+          set -o pipefail
+          course_source="$(mktemp -d)"
+          trap 'rm -rf "$course_source"' EXIT
+          git init --quiet "$course_source"
+          git -C "$course_source" fetch --quiet --depth 1 https://github.com/snowch/quant-research-lab.git "$QUANT_COURSE_COMMIT"
+          mkdir -p _build/html/quant-research-lab
+          git -C "$course_source" archive FETCH_HEAD:docs | tar -x -C _build/html/quant-research-lab
+          test -f _build/html/quant-research-lab/index.html
+          test -f _build/html/quant-research-lab/quant-research-labs.zip
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

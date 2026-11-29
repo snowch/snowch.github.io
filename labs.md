@@ -166,6 +166,10 @@ Parquet Lab builds the reader used by Query Engine Lab, so they work well in tha
 ```{div}
 :class: resource-list labs-entries
 
+- [Quant Research Lab](https://snowch.github.io/quant-research-lab/)
+
+  Work through quantitative finance and systematic trading research using worked maths, reproducible Python labs, and a volatility-hedging capstone. **4 parts · 60 core lessons**
+
 - [Scientific Method Lab](https://snowch.github.io/scientific-method-lab/)
 
   Design fair experiments, analyse uncertainty and test hypotheses through 30 short Python investigations running in your browser
