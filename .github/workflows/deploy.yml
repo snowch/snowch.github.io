@@ -86,7 +86,7 @@ jobs:
 
       - name: Include Quant Research Lab
         env:
-          QUANT_COURSE_COMMIT: 688cbf881f429e729a003ef55235f05de089f725
+          QUANT_COURSE_COMMIT: 56b177fee0fcb8b8956e86397bbce22ec0dbf11e
         run: |
           set -o pipefail
           course_source="$(mktemp -d)"
