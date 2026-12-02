@@ -37,6 +37,10 @@ Offline support varies by lab. If a lab offers an offline copy in **App status**
 
   Learn RISC-V through focused lessons: edit, compile, debug and run real assembly and C in an xv6 guest, all in your browser
 
+- [Pico Embedded Systems Lab](https://snowch.github.io/pico-embedded-lab/)
+
+  Compile and execute real RISC-V assembly in your browser, inspect CPU instructions and explore GPIO on a virtual Pico 2. **Early preview.**
+
 - [Systems Lab](https://snowch.github.io/computer-systems/) — *Systems From Scratch*
 
   Explore machine code, memory, operating systems and CPU performance through RISC-V/xv6 experiments and measurements on real hardware
