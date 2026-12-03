@@ -46,6 +46,8 @@ project:
               url: https://snowch.github.io/riscv-assembly-lab/
             - title: xv6 Lab
               url: https://snowch.github.io/xv6-lab/
+            - title: Systems Performance Lab
+              url: https://github.com/snowch/systems-performance-lab
             - title: C Network Programming Lab
               url: https://snowch.github.io/c-network-programming-lab/
             - title: C Linux Systems Lab
