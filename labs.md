@@ -45,6 +45,10 @@ Offline support varies by lab. If a lab offers an offline copy in **App status**
 
   Learn how an operating system works through 99 source-led lessons and 25 kernel-explorer experiments with a real xv6 kernel, covering processes, virtual memory, scheduling and filesystems
 
+- [Systems Performance Lab](https://github.com/snowch/systems-performance-lab) — *In development*
+
+  Investigate where Linux workloads spend time using browser experiments and measurements from real hardware. [View the course outline](https://github.com/snowch/systems-performance-lab/issues/1).
+
 - [C Network Programming Lab](https://snowch.github.io/c-network-programming-lab/)
 
   Start with Linux socket APIs in C, then work through TCP, UDP, DNS, TLS, Unix-domain sockets and loopback diagnostics
