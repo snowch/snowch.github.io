@@ -41,10 +41,6 @@ Offline support varies by lab. If a lab offers an offline copy in **App status**
 
   Compile and execute real RISC-V assembly in your browser, inspect CPU instructions and explore GPIO on a virtual Pico 2. **Early preview.**
 
-- [Systems Lab](https://snowch.github.io/computer-systems/) — *Systems From Scratch*
-
-  Explore machine code, memory, operating systems and CPU performance through RISC-V/xv6 experiments and measurements on real hardware
-
 - [xv6 Lab](https://snowch.github.io/xv6-lab/)
 
   Learn how an operating system works through 99 source-led lessons and 25 kernel-explorer experiments with a real xv6 kernel, covering processes, virtual memory, scheduling and filesystems
