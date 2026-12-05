@@ -41,6 +41,10 @@ Offline support varies by lab. If a lab offers an offline copy in **App status**
 
   Compile and execute real RISC-V assembly in your browser, inspect CPU instructions and explore GPIO on a virtual Pico 2. **Early preview.**
 
+- [FreeRTOS Lab](https://snowch.github.io/FreeRTOS-lab/)
+
+  Learn real-time tasks, scheduling and deadlines through editable C programs compiled and executed in your browser against the actual FreeRTOS kernel on an emulated RISC-V CPU. An optional Pico 2 hardware track is planned. **Active development — Chapter 1 available.**
+
 - [xv6 Lab](https://snowch.github.io/xv6-lab/)
 
   Learn how an operating system works through 99 source-led lessons and 25 kernel-explorer experiments with a real xv6 kernel, covering processes, virtual memory, scheduling and filesystems
