@@ -105,7 +105,7 @@ Offline support varies by lab. If a lab offers an offline copy in **App status**
 
 ```
 
-## Data Engineering & AI
+## Data Engineering
 
 Parquet Lab builds the reader used by Query Engine Lab, so they work well in that order.
 
@@ -148,17 +148,19 @@ Parquet Lab builds the reader used by Query Engine Lab, so they work well in tha
 
   Design fair technology comparisons, run browser experiments and downloadable service harnesses, analyse evidence and build a recommendation
 
-- [Observability & Anomaly Detection](anomaly-detection.md)
+- [Metadata Systems](https://snowch.github.io/metadata-book/)
 
-  Work through notebooks and examples for embeddings, anomaly detection and deployment with observability data
+  Understand metadata collection, lineage, quality, governance and controlled reuse through worked examples and a visual metadata map
+```
+
+## Machine Learning & AI
+
+```{div}
+:class: resource-list labs-entries
 
 - [ML-101](https://github.com/snowch/ml-101/blob/main/00-README-FIRST.ipynb)
 
   Practise machine learning fundamentals with scikit-learn
-
-- [Reinforcement Learning Lab](https://snowch.github.io/reinforcement-learning-lab/)
-
-  Explore decisions, feedback and learning through original interactive experiments that execute locally in WebAssembly. **Early release — Chapter 0 available.**
 
 - [PyTorch Lab](https://snowch.github.io/pytorch-lab/)
 
@@ -168,31 +170,13 @@ Parquet Lab builds the reader used by Query Engine Lab, so they work well in tha
 
   Vector representations, similarity search and deploying embedding systems at scale
 
-- [Metadata Systems](https://snowch.github.io/metadata-book/)
+- [Observability & Anomaly Detection](anomaly-detection.md)
 
-  Understand metadata collection, lineage, quality, governance and controlled reuse through worked examples and a visual metadata map
-```
+  Work through notebooks and examples for embeddings, anomaly detection and deployment with observability data
 
-## Research & Evidence
+- [Reinforcement Learning Lab](https://snowch.github.io/reinforcement-learning-lab/)
 
-```{div}
-:class: resource-list labs-entries
-
-- [Quant Research Lab](https://snowch.github.io/quant-research-lab/)
-
-  Work through quantitative finance and systematic trading research using worked maths, reproducible Python labs, and a volatility-hedging capstone. **4 parts · 60 core lessons**
-
-- [Scientific Method Lab](https://snowch.github.io/scientific-method-lab/)
-
-  Design fair experiments, analyse uncertainty and test hypotheses through 30 short Python investigations running in your browser
-
-- [Causal Inference Lab](https://snowch.github.io/causal-inference-lab/)
-
-  Infer causal effects from observational data through 18 browser Python investigations covering causal diagrams, fair comparisons and the assumptions behind each estimate
-
-- [Sensitivity Analysis Lab](https://snowch.github.io/sensitivity-analysis-lab/)
-
-  Use simulations and logs to find what drives an outcome, then apply the methods to a household electricity budget
+  Explore decisions, feedback and learning through original interactive experiments that execute locally in WebAssembly. **Early release — Chapter 0 available.**
 ```
 
 ## Mathematics
@@ -227,6 +211,28 @@ Parquet Lab builds the reader used by Query Engine Lab, so they work well in tha
 - [Matrix Calculus](matrix-calculus.md)
 
   Matrix derivatives, gradients, Jacobians and Hessians for machine learning
+```
+
+## Research & Evidence
+
+```{div}
+:class: resource-list labs-entries
+
+- [Quant Research Lab](https://snowch.github.io/quant-research-lab/)
+
+  Work through quantitative finance and systematic trading research using worked maths, reproducible Python labs, and a volatility-hedging capstone. **4 parts · 60 core lessons**
+
+- [Scientific Method Lab](https://snowch.github.io/scientific-method-lab/)
+
+  Design fair experiments, analyse uncertainty and test hypotheses through 30 short Python investigations running in your browser
+
+- [Causal Inference Lab](https://snowch.github.io/causal-inference-lab/)
+
+  Infer causal effects from observational data through 18 browser Python investigations covering causal diagrams, fair comparisons and the assumptions behind each estimate
+
+- [Sensitivity Analysis Lab](https://snowch.github.io/sensitivity-analysis-lab/)
+
+  Use simulations and logs to find what drives an outcome, then apply the methods to a household electricity budget
 ```
 
 ## Media
