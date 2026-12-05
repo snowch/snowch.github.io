@@ -152,6 +152,10 @@ Parquet Lab builds the reader used by Query Engine Lab, so they work well in tha
 
   Practise machine learning fundamentals with scikit-learn
 
+- [Reinforcement Learning Lab](https://snowch.github.io/reinforcement-learning-lab/)
+
+  Explore decisions, feedback and learning through original interactive experiments that execute locally in WebAssembly. **Early release — Chapter 0 available.**
+
 - [PyTorch Lab](https://snowch.github.io/pytorch-lab/)
 
   Edit and run real PyTorch on the CPU in your browser, from tensors and autograd to training image classifiers and a tiny causal decoder
