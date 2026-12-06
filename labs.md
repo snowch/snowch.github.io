@@ -272,6 +272,10 @@ The [Common Ground series](common-ground.md) offers introductory psychology cour
 ```{div}
 :class: resource-list labs-entries
 
+- [Human Biochemistry Lab](https://snowch.github.io/human-biochemistry-lab/)
+
+  Explore chemical signalling, receptors, behaviour and evidence through interactive browser models. **Educational draft — Chapter 1 available; scientific editorial review pending.**
+
 - [Everyday CBT](https://snowch.github.io/everyday-cbt/)
 
   Learn introductory CBT skills through twelve illustrated stories, recorded narration, decisions and practical labs. **Draft course; practitioner review pending.**
