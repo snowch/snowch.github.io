@@ -76,6 +76,10 @@ Offline support varies by lab. If a lab offers an offline copy in **App status**
 - [CUDA Python Lab](https://snowch.github.io/cuda-python-lab/)
 
   Write and trace CUDA kernels in Python through browser experiments, then export notebooks to verify and profile them on an NVIDIA GPU
+
+- [GPU Infrastructure Lab](https://snowch.github.io/gpu-infrastructure-lab/) — *Planned*
+
+  Plan, diagnose and operate GPU systems using captured hardware evidence, browser-based analysis and native terminal exercises. [View the curriculum plan](https://github.com/snowch/gpu-infrastructure-lab/issues/1).
 ```
 
 ## Programming
@@ -177,6 +181,39 @@ Parquet Lab builds the reader used by Query Engine Lab, so they work well in tha
 - [Reinforcement Learning Lab](https://snowch.github.io/reinforcement-learning-lab/)
 
   Explore decisions, feedback and learning through original interactive experiments that execute locally in WebAssembly. **Early release — Chapter 0 available.**
+```
+
+## GPU Specialism
+
+A cross-topic learning path through GPU programming, ML applications and infrastructure. These courses also appear in their original topic groups. Choose the level that matches your goal; the list is not a required sequence.
+
+```{div}
+:class: resource-list labs-entries
+
+- [CUDA C++ Lab](https://snowch.github.io/cuda-cpp-lab/)
+
+  Understand GPU architecture and kernel execution through CUDA C++.
+
+- [CUDA Python Lab](https://snowch.github.io/cuda-python-lab/)
+
+  Write and optimise kernels, investigate memory, peer transfers and collective algorithms.
+
+- [PyTorch Lab](https://snowch.github.io/pytorch-lab/)
+
+  Build and optimise ML applications. [Distributed ML lessons are planned](https://github.com/snowch/pytorch-lab/issues/10).
+
+- [GPU Infrastructure Lab](https://snowch.github.io/gpu-infrastructure-lab/) — *Planned*
+
+  Plan capacity and placement, analyse telemetry and topology, and practise native GPU cluster operations. [View the planned curriculum and requirements](https://github.com/snowch/gpu-infrastructure-lab/issues/1).
+
+- [Systems Performance Lab](https://snowch.github.io/systems-performance-lab/) — *In development*
+
+  Supporting study: diagnose host-side Linux performance and resource bottlenecks.
+
+- [Benchmarking Lab](https://snowch.github.io/benchmarking-lab/chapters/start-here.html)
+
+  Supporting study: design fair comparisons and interpret measured performance evidence.
+
 ```
 
 ## Mathematics
