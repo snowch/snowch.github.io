@@ -41,6 +41,10 @@ Offline support varies by lab. If a lab offers an offline copy in **App status**
 
   Compile and execute real RISC-V assembly in your browser, inspect CPU instructions and explore GPIO on a virtual Pico 2. **Early preview.**
 
+- [ROS 2 Playground](https://snowch.github.io/ros2-playground/)
+
+  Edit and run C++ in your browser to see how changing the turn rate in a ROS 2 `Twist` message changes a simulated robot’s path. **Early preview.**
+
 - [FreeRTOS Lab](https://snowch.github.io/FreeRTOS-lab/)
 
   Learn real-time tasks, scheduling and deadlines through editable C programs compiled and executed in your browser against the actual FreeRTOS kernel on an emulated RISC-V CPU. An optional Pico 2 hardware track is planned. **Active development — Chapter 1 available.**
