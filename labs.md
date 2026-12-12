@@ -311,7 +311,7 @@ The [Common Ground series](common-ground.md) offers introductory psychology cour
 
 - [Human Biochemistry Lab](https://snowch.github.io/human-biochemistry-lab/)
 
-  Explore chemical signalling, receptors, behaviour and evidence through interactive browser models. **Educational draft — Chapters 1–2 available; AI-assisted scientific editorial review completed, no qualified human review.**
+  Explore chemical signalling, sleep, stress, appetite and behaviour through 60 lessons across 15 chapters. Work through evidence comparisons and a fictional investigation capstone. **Educational draft. AI-assisted scientific editorial review completed. Qualified human review is pending.**
 
 - [Everyday CBT](https://snowch.github.io/everyday-cbt/)
 
