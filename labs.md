@@ -97,7 +97,7 @@ Offline support varies by lab. If a lab offers an offline copy in **App status**
 
 - [C Foundry](https://snowch.github.io/c-foundry/)
 
-  Learn C, memory management, algorithms and database internals through editable browser examples and native investigations. **9 focused labs · 227 lessons**
+  Learn C, memory management, algorithms and database internals through editable examples and experiments in Browser Linux. **11 parts**
 
 - [C++ Foundry](https://snowch.github.io/cpp-foundry/)
 
@@ -185,6 +185,51 @@ Parquet Lab builds the reader used by Query Engine Lab, so they work well in tha
 - [Reinforcement Learning Lab](https://snowch.github.io/reinforcement-learning-lab/)
 
   Explore decisions, feedback and learning through original interactive experiments that execute locally in WebAssembly. **Early release — Chapter 0 available.**
+```
+
+## Embedded Systems & Robotics Specialism
+
+Follow a bit from a register to a microcontroller pin, then explore how software controls a robot’s motion. Start with C Foundry if you’re new to C, or jump to the Pico lab if you’re ready to program a virtual microcontroller.
+
+```{div}
+:class: resource-list labs-entries
+
+- [Bit Lab](https://snowch.github.io/bit-lab/)
+
+  Use a bit mask to inspect or change one flag while preserving the others. **Draft course.**
+
+- [Digital Design](https://snowch.github.io/digital-design/)
+
+  See how logic gates combine to store bits and build a working computer.
+
+- [C Foundry](https://snowch.github.io/c-foundry/)
+
+  Learn C pointers and arrays, then read compiler listings to see how the processor uses registers and memory.
+
+- [Arm Assembly Lab](https://snowch.github.io/assembly-lab/)
+
+  Step through Arm instructions alongside the C code that produced them.
+
+- [RISC-V Assembly Lab](https://snowch.github.io/riscv-assembly-lab/)
+
+  Edit and debug C and RISC-V assembly in xv6 before trying RISC-V on a virtual Pico 2.
+
+- [Pico Embedded Systems Lab](https://snowch.github.io/pico-embedded-lab/)
+
+  Run RISC-V assembly on a virtual Pico 2 and explore its general-purpose input and output pins. **Early preview.**
+
+- [FreeRTOS Lab](https://snowch.github.io/FreeRTOS-lab/)
+
+  Edit C programs to see how the FreeRTOS kernel schedules tasks on an emulated RISC-V processor. **Chapter 1 available.**
+
+- [C++ Foundry](https://snowch.github.io/cpp-foundry/)
+
+  Practise managing object lifetimes and resources in modern C++ before writing robot controllers.
+
+- [ROS 2 Playground](https://snowch.github.io/ros2-playground/)
+
+  Change the turn rate in a ROS 2 `Twist` message using C++ and compare the simulated robot’s path with your prediction. **Early preview.**
+
 ```
 
 ## GPU Specialism
