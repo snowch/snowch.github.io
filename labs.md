@@ -43,7 +43,7 @@ Offline support varies by lab. If a lab offers an offline copy in **App status**
 
 - [ROS 2 Playground](https://snowch.github.io/ros2-playground/)
 
-  Edit and run C++ in your browser to see how changing the turn rate in a ROS 2 `Twist` message changes a simulated robot’s path. **Early preview.**
+  Learn ROS 2 Jazzy with editable C++ programs, from message delivery and sensors to path planning and robot arms. Wait for **Ready offline** to study without a connection. **17 modules · 54 lessons.**
 
 - [FreeRTOS Lab](https://snowch.github.io/FreeRTOS-lab/)
 
@@ -228,7 +228,7 @@ Follow a bit from a register to a microcontroller pin, then explore how software
 
 - [ROS 2 Playground](https://snowch.github.io/ros2-playground/)
 
-  Change the turn rate in a ROS 2 `Twist` message using C++ and compare the simulated robot’s path with your prediction. **Early preview.**
+  Program a simulated warehouse robot, test how it responds to a failed laser and transfer the final controller to an optional native ROS 2 Jazzy package. **17 modules · 54 lessons.**
 
 ```
 
