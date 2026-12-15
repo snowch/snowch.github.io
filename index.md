@@ -24,7 +24,7 @@ I help enterprise and public sector teams design and deliver production-ready da
 ```{div}
 :class: home-actions
 
-[Browse books, labs & courses](labs.md)
+[Browse guides](books.md)
 
 [About me](#about)
 ```
@@ -48,10 +48,6 @@ BEng (Hons), MBA (Tech Mgmt), CISSP · Gloucestershire, UK
 
 ```{div}
 :class: resource-list home-directory
-
-- [Books, Labs & Courses](labs.md)
-
-  Hands-on learning in computing, data, mathematics, media and psychology.
 
 - [Guides](books.md)
 

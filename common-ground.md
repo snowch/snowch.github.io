@@ -21,5 +21,3 @@ Choose **Offline** in a course header to save the course in your browser.
 ```{include} includes/common-ground-courses.md
 ```
 ````
-
-[Browse the full Books, Labs & Courses catalogue](labs.md)

@@ -6,8 +6,6 @@ site:
 
 # Guides
 
-Browse [Books, Labs & Courses](labs.md) for books, courses and hands-on projects.
-
 ```{div}
 :class: resource-list directory-grid
 
